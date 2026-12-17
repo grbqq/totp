@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "totp"
+version = "0.1.0"
+description = "A from-scratch TOTP/HOTP generator and verifier implementing RFC 4226 and RFC 6238"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Naim" }]
+keywords = ["totp", "hotp", "2fa", "otp", "rfc4226", "rfc6238", "security", "cli"]
+classifiers = [
+    "Environment :: Console",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: MacOS",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+    "Topic :: Security :: Cryptography",
+]
+
+[project.scripts]
+totp = "totp.cli:main"
+
+[tool.setuptools]
+packages = ["totp"]
